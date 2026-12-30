@@ -1,5 +1,5 @@
 # 💫 About Me:
-🔭 I'm currently working on<br>Building practical projects across Full-Stack Development, Data Analytics, and DevOps/Cloud.<br><br>👯 I'm looking to collaborate on<br>Open-source projects, startup ideas, and practical software projects.<br><br>🌱 I'm currently learning<br>Full-Stack Development, Data Analytics, DevOps, Cloud, and modern software engineering practices.<br><br>💬 Ask me about<br>My projects, Git/GitHub, Python, SQL, Full-Stack Development, Data Analytics, and DevOps.<br><br>⚡ Fun fact<br>I'm an entrepreneur and continuous learner who enjoys turning ideas into practical products and learning by building.
+🔭 I'm currently working on<br>Building practical projects across Full-Stack Development DevOps/Cloud.<br><br>👯 I'm looking to collaborate on<br>Open-source projects, startup ideas, and practical software projects.<br><br>🌱 I'm currently learning<br>Full-Stack Development, Data Analytics, DevOps, Cloud, and modern software engineering practices.<br><br>💬 Ask me about<br>My projects, Git/GitHub, Python, SQL, Full-Stack Development, Data Analytics, and DevOps.<br><br>⚡ Fun fact<br>I'm an entrepreneur and continuous learner who enjoys turning ideas into practical products and learning by building.
 
 
 ## 🌐 Socials:
